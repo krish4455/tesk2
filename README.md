@@ -36,5 +36,24 @@ docker build -t <docker-username>/tesk2:latest .
 
 docker run -p 8000:8000 <docker-username>/tesk2:latest
 
+
+
+## GitHub Actions Workflow
+
+- File: `.github/workflows/ci.yml`
+- Triggered on: Push or Pull Request to `main` branch
+- Steps:
+  1. Checkout repository
+  2. Set up Docker Buildx
+  3. Log in to Docker Hub
+  4. Build and push Docker image
+
+### Required GitHub Secrets
+- `DOCKER_USERNAME` → Docker Hub username
+- `DOCKER_PASSWORD` → Docker Hub password or PAT
+
+
+
+
 docker-compose up --build
 
