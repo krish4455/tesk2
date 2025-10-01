@@ -7,6 +7,7 @@ This repository contains a Python application containerized with Docker and auto
 ## Project Structure
 
 tesk2/
+
 ├── src/ # Source code
 ├── requirements.txt # Python dependencies
 ├── Dockerfile # Docker image definition
