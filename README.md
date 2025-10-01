@@ -6,6 +6,15 @@ This repository contains a Python application containerized with Docker and auto
 
 ## Project Structure
 
+tesk2/
+├── src/ # Source code
+├── requirements.txt # Python dependencies
+├── Dockerfile # Docker image definition
+├── docker-compose.yml # Docker Compose configuration
+└── .github/
+└── workflows/
+└── ci.yml # GitHub Actions workflow
+
 
 
 ---
